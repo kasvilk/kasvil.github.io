@@ -1,0 +1,1 @@
+import{A as e,T as t,b as n,f as r,g as i,k as a,m as o,x as s,y as c}from"../chunks/BiGlipNH.js";import{t as l}from"../chunks/DiRbwccu.js";var u=i(`<h1> </h1> <p> </p>`,1);function d(i,d){e(d,!0);var f=u(),p=c(f),m=n(p,!0),h=s(p,2),g=n(h,!0);t(()=>{r(m,l.status),r(g,l.error?.message)}),o(i,f),a()}export{d as component};

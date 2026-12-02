@@ -1,0 +1,1 @@
+import{A as e,N as t,g as n,j as r,k as i,m as a,r as o}from"../chunks/BiGlipNH.js";r();var s=n(`<h1>Welcome to SvelteeeeKit</h1> <p>Visit <a href="https://svelte.dev/docs/kit">svelte.dev/docs/kit</a> to read the documentation</p>`,1);function c(n,r){e(r,!1);var c={prerender:!1},l=s();return t(2),a(n,l),o(r,`prerender`,!1),i(c)}export{c as component};
